@@ -35,7 +35,6 @@ session_start();
         <input type="hidden" name="scenario_id" value="<?= $scenario_id ?>">
         <input type="hidden" name="question_id" value="<?= $question['id'] ?>">
         <input type="hidden" name="step" value="<?= $step ?>">
-    
     <?php
     foreach($answers as $answer):?>
     <button type="submit" name="answer_id" value="<?= $answer['id'] ?>">

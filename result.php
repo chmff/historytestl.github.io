@@ -5,8 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="css/result.css">
 </head>
 <body>
+    <header>
+        <div class = "logo">
+            <h1>26</h1>
+            <p>двадцатьшестые</p>
+        </div>
+        <div class="nav">
+                <a href="catalog.html">Главная</a>
+                <a href="catalog.html">Каталог</a>
+                <a href="autoPage.php">Аккаунт</a>
+            </div>
+    </header>
     <?php 
     require_once 'database/connection.php';
     $score = 0;
@@ -26,12 +38,16 @@
         $conn->query("INSERT INTO results(user_id, scenario_id, total_score, result_id) VALUES ($user_id, $scenario_id, $score, " . $result_text['id'] . ")");
     }
     ?>
+    <div class="box">
+    <div class="top">
     <h1>Результат</h1>
-    <p><?= $score ?></p>
-    <h2><?= $result_text['title']; ?></h2>
+    <p><?= $score ?> правильных ответов из 10</p></div>
+    <h3><?= $result_text['title_text']; ?></h3>
     <p><?= $result_text['description']; ?></p>
-    <a href="php/logOut.php">Выйти</a>
-    <a href="test.php?scenario_id=<?= $scenario_id ?>&step=1">Пройти заново</a>
+    <div class="bot">
+    <a href="test.php" class="btn">Пройти заново</a>
+    <a href="test2.php" class="btn">Следующий уровень</a></div>
+    </div>
 </body>
 </html>
 <?php

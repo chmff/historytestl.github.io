@@ -19,6 +19,17 @@ $_SESSION['answers'][] = [
     $answer = $result->fetch(PDO::FETCH_ASSOC);
       $_SESSION['score'] += $answer['score'];
 $next_step = $step + 1;
-header("Location: test.php?scenario_id=$scenario_id&step=$next_step");
-exit();
+if($scenario_id == 1){
+   header("Location: test.php?scenario_id=$scenario_id&step=$next_step");
+    exit(); 
+}
+if($scenario_id == 2){
+   header("Location: test2.php?scenario_id=$scenario_id&step=$next_step");
+    exit(); 
+}
+if($scenario_id == 3){
+   header("Location: test3.php?scenario_id=$scenario_id&step=$next_step");
+    exit(); 
+}
+
 ?>

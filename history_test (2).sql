@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Хост: 127.0.0.1
--- Время создания: Апр 27 2026 г., 16:52
+-- Время создания: Май 01 2026 г., 17:02
 -- Версия сервера: 10.4.32-MariaDB
 -- Версия PHP: 8.2.12
 
@@ -215,7 +215,7 @@ INSERT INTO `results` (`id`, `user_id`, `scenario_id`, `total_score`, `result_id
 CREATE TABLE `result_text` (
   `id` int(11) NOT NULL,
   `scenario_id` int(11) NOT NULL,
-  `title` varchar(255) NOT NULL,
+  `title_text` varchar(255) NOT NULL,
   `min_score` int(11) NOT NULL,
   `max_score` int(11) NOT NULL,
   `description` text NOT NULL
@@ -225,7 +225,7 @@ CREATE TABLE `result_text` (
 -- Дамп данных таблицы `result_text`
 --
 
-INSERT INTO `result_text` (`id`, `scenario_id`, `title`, `min_score`, `max_score`, `description`) VALUES
+INSERT INTO `result_text` (`id`, `scenario_id`, `title_text`, `min_score`, `max_score`, `description`) VALUES
 (1, 1, 'Плохой результат', 0, 3, 'Больше НИКОГДА не участвуй в исторических викторинах, лучше не позорься.'),
 (2, 1, 'Нормальный результат', 4, 8, 'Береги голову свою, она еще пригодится.'),
 (3, 1, 'Хороший результат', 8, 10, 'Проверь свои знания на следующем уровне) '),
